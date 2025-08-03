@@ -26,6 +26,12 @@ local M = {
 				cterm_color = "84",
 				name = "scPlugin",
 			},
+			quark = {
+				icon = "", --milk bottle (I can explain)
+				colcr = "@ffffdf", --white (evidently)
+				cterm_color = "230",
+				name = "scQuark",
+			},
 			ly = {
 				icon = "󰽮", --or 󰽰 but how boring is that
 				color = "#ffff00", --yeller
